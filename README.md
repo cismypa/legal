@@ -16,6 +16,38 @@ The German documents are the source and controlling publication texts for
 German/EU use. The English documents are non-binding convenience translations
 and should be kept in sync with the German source texts.
 
+## Generate HTML for Google Sites
+
+Run [generate-html.py](generate-html.py) from the repository root to generate
+Google Sites-ready HTML snippets from the four publication Markdown files:
+
+```bash
+# macOS/Linux
+./generate-html.py
+
+# macOS/Linux alternative
+python3 generate-html.py
+
+# Windows
+py generate-html.py
+```
+
+The script writes these generated files next to the Markdown sources:
+
+- `datenschutz.html`
+- `impressum.html`
+- `legal-notice-en.html`
+- `privacy-en.html`
+
+These HTML files are ignored by Git. Regenerate them whenever a Markdown source
+changes, then paste the relevant HTML file contents into Google Sites via
+`Insert > Embed > Embed code`.
+
+If `pandoc` is installed, the script uses it for Markdown conversion. If not, it
+falls back to a small built-in converter that supports the Markdown subset used
+by these legal documents. Internal links between the Markdown files are rewritten
+to the corresponding `https://sites.google.com/view/cismypa/...` URLs.
+
 ## Current legal baseline
 
 The documents are aligned to the following German and EU framework as of the
