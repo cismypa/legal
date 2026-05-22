@@ -1,50 +1,52 @@
 # Legal Notice
 
-According to [§ 5 TMG](https://www.gesetze-im-internet.de/tmg/__5.html).
+Information pursuant to [Section 5 of the German Digital Services Act (DDG)](https://www.gesetze-im-internet.de/ddg/__5.html) and [Section 18 of the German Interstate Media Treaty (MStV)](https://www.gesetze-bayern.de/Content/Document/MStV-18), where applicable.
 
-Development Dr. rer. nat. Markus Borris  
-Neuer Weg 2c  
-01239 Dresden  
-Sachsen, Germany
+## Service Provider
 
-Email: devmborris@gmail.com
-Mobil: +491723674183
+Development Dr. rer. nat. Markus Borris<br>
+Neuer Weg 2c<br>
+01239 Dresden<br>
+Saxony, Germany
+
+Email: devmborris@gmail.com<br>
+Phone: +49 172 3674183
 
 This is a sole proprietorship.
 
-For convenience sometimes the name **Cismypa** is used instead. This is not a company's name. But this label is to be understood synonymously to the aforementioned person of contact.
+For convenience, the name **Cismypa** may be used. It is not a company name and is to be understood as referring to the service provider named above.
 
-The mentioned reference person respectively webmaster is responsible in the sense of [§ 10 Abs. 3 MDStV](http://www.internetrecht.justlaw.de/mediendienstestaatsvertrag/10-mdstv.htm) as well.
+## Person Responsible for Editorial Content
 
-**For any questions please contact the aforementioned person.**
+Responsible within the meaning of Section 18(2) MStV, insofar as journalistic-editorial content is provided:
 
-## Disclaimer
+Dr. rer. nat. Markus Borris<br>
+Neuer Weg 2c<br>
+01239 Dresden<br>
+Saxony, Germany
 
-### Regarding own content
+## Consumer Dispute Resolution
 
-According to [§ 7 Abs.1 TMG](https://www.gesetze-im-internet.de/tmg/__7.html) we are responsible for own content on this website due to common law.
+We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer dispute resolution body.
 
-The contents of these web pages are created with great care to best knowledge. Nevertheless we can not assume liability regarding correctness, completeness and actuality.
+The [European Online Dispute Resolution platform](https://consumer-redress.ec.europa.eu/site-relocation_en?event=main.help.show) was discontinued on 20 July 2025; therefore no link to that platform is provided.
 
-That is, your are using the contents at your own risk. Especially we are not liable for
+## Liability for Content
 
-* the use of the data with respect to the laws holding in your special situation
-* retrieving and using the information on your system without danger.
+We are responsible for our own content in accordance with general law. The content is prepared with care, but no warranty is given for its accuracy, completeness, or timeliness.
 
-### Regarding external content
+For third-party information and user content, the limited-liability rules in Articles 4 to 8 of [Regulation (EU) 2022/2065 (Digital Services Act)](https://eur-lex.europa.eu/eli/reg/2022/2065/oj) and the supplementary provisions of the DDG apply in particular. Obligations to remove or block information under general law remain unaffected. If we become aware of specific legal violations, we will remove or block the affected content without undue delay.
 
-According to [§§ 8 bis 10 TMG](https://www.gesetze-im-internet.de/tmg/__8.html) we are not responsible to review transmitted or saved information of externals, e.g. postings, or investigate their legal status. This does not touch our responsibility to remove or lock data demanded by general law. But our liability does not start earlier than taking notice of a law being broken. We will remove affected information immediately then.
+## External Links
 
-### Regarding external links
-
-Our web pages contain links to external third party web pages, which are beyond our influence. Therefore we are not liable for those contents. Generally the person named under legal notice of the respective website is the one responsible. Before publishing any external link we are reviewing the target website regarding legally questionable content and will not publish if something like that is recognizable for us. We are removing links whenever any such problems occur later on. But, unfortunately a continuous investigation of third-party pages is practically impossible‌.
+Our services may contain links to external third-party websites. We have no influence over their content. The respective provider or operator is always responsible for that content. If we become aware of specific legal violations, we will remove such links without undue delay.
 
 ## Copyright
 
-The contents created and provided at this web presence are governed by German copyright law. Replication, modification, processing and any kind of exploitation beyond the copyright law need written approval of the mentioned webmaster. Third party information is of course always be made recognizable as such, that is copyright of others is respected. Should you notice any violation please contact us as soon as possible.
+Content created by the service provider is subject to German copyright law. Reproduction, editing, distribution, or any other use outside the statutory limits of copyright requires the prior consent of the relevant rights holder. Third-party content is identified as such where recognizable.
 
-## Privacy policy regarding our own contact data
+If you notice a legal violation, please inform us. If we become aware of specific legal violations, we will remove the affected content without undue delay.
 
-We hereby explicitly disagree with delivery of advertisement and any kind of information directed to the contact data which we provided according to our duty of legal notice. Unless we explicitly requested that information.
+## No Advertising Use of Contact Data
 
-In the case of violation we will take legal action.
+Use of the contact data published as part of this legal notice for sending unsolicited advertising or informational material is objected to. We reserve the right to take legal action in the event of unlawful use.

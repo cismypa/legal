@@ -1,49 +1,52 @@
 # Impressum
 
-Gemäß [§ 5 TMG](https://www.gesetze-im-internet.de/tmg/__5.html).
+Angaben nach [§ 5 Digitale-Dienste-Gesetz (DDG)](https://www.gesetze-im-internet.de/ddg/__5.html) und [§ 18 Medienstaatsvertrag (MStV)](https://www.gesetze-bayern.de/Content/Document/MStV-18), soweit anwendbar.
 
-Development Dr. rer. nat. Markus Borris  
-Neuer Weg 2c  
-01239 Dresden  
-Sachsen, Deutschland (Germany)
+## Diensteanbieter
 
-Email: devmborris@gmail.com
-Mobil: +491723674183
+Development Dr. rer. nat. Markus Borris<br>
+Neuer Weg 2c<br>
+01239 Dresden<br>
+Sachsen, Deutschland
+
+E-Mail: devmborris@gmail.com<br>
+Telefon: +49 172 3674183
 
 Es handelt sich um ein Einzelunternehmen.
 
-Der Einfachheit und Kürze halber wird mitunter die Bezeichnung **Cismypa** verwendet. Dies ist kein Firmenname. Die Bezeichnung ist aber als Synonym zu dem genannten Ansprechpartner zu verstehen.
+Der Einfachheit halber wird mitunter die Bezeichnung **Cismypa** verwendet. Dies ist kein Firmenname. Die Bezeichnung ist als Synonym für den oben genannten Diensteanbieter zu verstehen.
 
-Der genannte Ansprechpartner bzw. Seitenbetreiber ist auch als Verantwortlicher im Sinne von [§ 10 Abs. 3 MDStV](http://www.internetrecht.justlaw.de/mediendienstestaatsvertrag/10-mdstv.htm) anzusehen
+## Inhaltlich verantwortlich
 
-**Wenden Sie sich bei Fragen bitte an den genannten Ansprechpartner.**
+Inhaltlich verantwortlich im Sinne von § 18 Abs. 2 MStV, soweit journalistisch-redaktionelle Inhalte angeboten werden:
 
-## Haftungsausschluss
+Dr. rer. nat. Markus Borris<br>
+Neuer Weg 2c<br>
+01239 Dresden<br>
+Sachsen, Deutschland
 
-### Für eigene Inhalte
+## Verbraucherstreitbeilegung
 
-Gemäß [§ 7 Abs.1 TMG](https://www.gesetze-im-internet.de/tmg/__7.html) sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.
+Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
 
-Die Inhalte dieser Webseiten werden mit größtmöglicher Sorgfalt nach bestem Gewissen erstellt. Trotzdem kann keine Haftung für Richtigkeit, Vollständigkeit und Aktualität der Informationen übernommen werden.
+Die [Europäische Plattform zur Online-Streitbeilegung](https://consumer-redress.ec.europa.eu/site-relocation_en?event=main.help.show) wurde zum 20. Juli 2025 eingestellt; ein Link auf diese Plattform wird deshalb nicht mehr angegeben.
 
-D.h. Sie nutzen die Inhalte auf eigene Gefahr. Insbesondere wird nicht dafür gehaftet, dass
-- die Verwendung der Inhalte bzgl. der für Sie geltenden Rechtssprechung legal ist,
-- die Informationen auf Ihrem System gefahrlos abrufbar/anwendbar sind.
+## Haftung für Inhalte
 
-### Für fremde Inhalte
+Für eigene Inhalte sind wir nach den allgemeinen Gesetzen verantwortlich. Die Inhalte werden mit Sorgfalt erstellt. Eine Gewähr für Richtigkeit, Vollständigkeit und Aktualität kann dennoch nicht übernommen werden.
 
-Gemäß [§§ 8 bis 10 TMG](https://www.gesetze-im-internet.de/tmg/__8.html) sind wir nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen, z.B. Postings, zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Davon unberührt bleiben Verpflichtungen zur Entfernung oder Sperrung von Informationen nach allgemeinen Gesetzen. Haften können wir jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung. Wir werden entsprechende Inhalte daraufhin umgehend entfernen.
+Bei fremden Informationen und Nutzerinhalten gelten insbesondere die beschränkten Verantwortlichkeiten nach den Artikeln 4 bis 8 der [Verordnung (EU) 2022/2065 (Digital Services Act)](https://eur-lex.europa.eu/eli/reg/2022/2065/oj) sowie den ergänzenden Vorschriften des DDG. Verpflichtungen zur Entfernung oder Sperrung von Informationen nach den allgemeinen Gesetzen bleiben unberührt. Werden konkrete Rechtsverletzungen bekannt, entfernen oder sperren wir die betreffenden Inhalte unverzüglich.
 
-### Für externe Links
+## Externe Links
 
-Unsere Webseiten enthalten Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Entsprechend können wir keine Haftung für diese Inhalte übernehmen. Es ist immer der im jeweiligen Impressum genannte Betreiber der externen Webseite verantwortlich. Bevor wir eine externe Verlinkung bei uns veröffentlichen, überprüfen wir die externe Webseite hinsichtlich etwaiger Rechtsverstöße und platzieren den Link nur, wenn keine rechtswidrigen Inhalte erkennbar sind. Werden Rechtverletzungen später bekannt, entfernen wir den entsprechenden Link umgehend. Leider ist aber eine ständige Kontrolle der fremden Seiten nicht praktikabel.
+Unsere Angebote können Links zu externen Webseiten Dritter enthalten. Auf deren Inhalte haben wir keinen Einfluss. Für diese Inhalte ist stets der jeweilige Anbieter oder Betreiber verantwortlich. Bei Bekanntwerden konkreter Rechtsverletzungen entfernen wir solche Links unverzüglich.
 
 ## Urheberrecht
 
-Die über diesen Internetauftritt durch den oben genannten Seitenbetreiber erstellten und veröffentlichten Inhalte unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des Genannten. Inhalte Dritter werden deutlich als solche gekennzeichnet, d.h. das Urheberrecht Dritter wird selbstverständlich beachtet. Sollten Sie dennoch eine Urheberrechtsverletzung bemerken, weisen Sie uns bitte schnellstmöglich darauf hin.
+Die durch den Diensteanbieter erstellten Inhalte unterliegen dem deutschen Urheberrecht. Vervielfältigung, Bearbeitung, Verbreitung und jede sonstige Verwertung außerhalb der gesetzlichen Schranken des Urheberrechts bedürfen der vorherigen Zustimmung des jeweiligen Rechteinhabers. Inhalte Dritter werden als solche gekennzeichnet, soweit sie erkennbar sind.
 
-## Datenschutz bzgl. unserer Kontaktdaten
+Wenn Sie eine Rechtsverletzung bemerken, weisen Sie uns bitte darauf hin. Bei Bekanntwerden konkreter Rechtsverletzungen entfernen wir die betreffenden Inhalte unverzüglich.
 
-Wir widersprechen hiermit ausdrücklich der Zusendung von Werbung und aller Art von Informationen an die im Rahmen der Impressumspflicht genannten Kontaktdaten, sofern wir diese Informationen nicht ausdrücklich angefordert haben.
+## Keine Werbenutzung der Kontaktdaten
 
-Im Falle von Zuwiderhandlung behalten uns rechtliche Schritte vor.
+Der Nutzung der im Rahmen der Anbieterkennzeichnung veröffentlichten Kontaktdaten zur Übersendung nicht ausdrücklich angeforderter Werbung oder Informationsmaterialien wird widersprochen. Bei rechtswidriger Nutzung behalten wir uns rechtliche Schritte vor.

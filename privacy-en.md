@@ -1,262 +1,130 @@
 # Privacy Policy
 
-Version 11.8.23, 16:56, [history of change](https://github.com/cismypa/legal/blob/master/privacy-en.md)
+Version: 22 May 2026, [history of changes](https://github.com/cismypa/legal/blob/master/privacy-en.md)
 
-## 1 Who is responsible for the protection of your data?
+This privacy policy describes the data-minimizing default operation of websites, apps, and software offered under the name **Cismypa**. If an individual service uses additional features, for example user accounts, payments, newsletters, contact forms, analytics, advertising, push notifications, maps, embedded videos, social media plugins, cloud synchronization, or crash-reporting SDKs, that service must include a specific privacy-policy supplement before publication.
 
-Responsible for the protection of the privacy of your data here is:
+## 1 Controller
 
-Development Dr. rer. nat. Markus Borris  
-Neuer Weg 2c  
-01239 Dresden  
-Sachsen, Germany
+The controller within the meaning of the General Data Protection Regulation (GDPR) is:
 
-Email: devmborris@gmail.com
+Development Dr. rer. nat. Markus Borris<br>
+Neuer Weg 2c<br>
+01239 Dresden<br>
+Saxony, Germany
 
-For convenience sometimes the name **Cismypa** is used instead. This is not a company's name. But this label is to be understood synonymously to the aforementioned person of contact.
+Email: devmborris@gmail.com<br>
+Phone: +49 172 3674183
 
-**For any questions please contact the aforementioned person.**
+The name **Cismypa** is not a company name. It is used as a synonym for the controller named above.
 
-## 2 What is this document all about?
+## 2 Principles
 
-It is about the protection of the privacy of your data.
+We process personal data only to the extent necessary for operation, security, communication, contract performance, or legal obligations. We do not sell personal data, disclose it for advertising purposes, perform profiling, or use automated decision-making that has legal or similarly significant effects.
 
-We will thoroughly explain what that means, concerning all of the following areas:
+The legal bases arise in particular from Article 6(1) GDPR:
 
-* generally
-* when visiting and using this website
-* when visiting and using other websites run by Cismypa
-* when installing and using software, including apps, distributed under the name of Cismypa
+- Article 6(1)(b) GDPR where processing is necessary for contract performance or pre-contractual steps;
+- Article 6(1)(c) GDPR where legal obligations apply;
+- Article 6(1)(f) GDPR where legitimate interests in secure operation, error analysis, abuse prevention, and communication prevail;
+- Article 6(1)(a) GDPR where consent is obtained.
 
-For each of the areas of application deviating from generality you will find uniquely denoted sections. For example applying this document to websites you would have to read:
+## 3 Websites and Server Logs
 
-* the whole document, except for sections having "app(s)" or "software" appearing in their title
-* additionally sections, captioned with "website(s)"
-* perhaps sections addressing a specific website
+When you access our websites, technically necessary data transmitted by your browser or device is processed. This may include:
 
-According to [GDPR Art. 12 s. 1](https://gdpr-info.eu/art-12-gdpr/), general data protection regulation, it is our duty to inform you in a clear and comprehensible manner about various articles of this complex general data protection regulation. Especially about your rights and the usage of your private data by us.
+- IP address;
+- date and time of access;
+- requested address, file, or function;
+- referrer URL, if transmitted;
+- browser type, browser version, operating system, and language settings;
+- HTTP status code and amount of data transferred.
 
-Aside from this law, for us this is a serious topic anyway. Basic and honest intention is to getting along even completely without any personal data of yours. The very few exceptions to that we are going to explain here as thoroughly as possible.
+This data is processed to deliver the websites, ensure technical stability, analyze errors, and detect attacks or abuse. The legal basis is Article 6(1)(f) GDPR. Where processing is necessary to comply with legal obligations, the legal basis is Article 6(1)(c) GDPR.
 
-### 2.1 Security of your data, especially against third-party attack
+Server logs are generally deleted or anonymized no later than after 8 weeks. Longer retention occurs only where necessary to investigate specific security incidents, prevent abuse, or establish, exercise, or defend legal claims.
 
-Also we are always after using the latest software versions with accordingly high security standards in order to prevent illegal data collection and abuse by others.
+## 4 Contact
 
-But please note that technologically no one can guarantee 100% security for data transfers and storage on the internet.
+If you contact us by email, phone, or another channel, we process the information you provide, in particular contact details, the content of your request, and technical accompanying information, to handle your request.
 
-## 3 Data we collect from you
+Depending on the content of the request, the legal basis is Article 6(1)(b) GDPR, Article 6(1)(f) GDPR, or Article 6(1)(c) GDPR. The data is deleted once it is no longer required for handling the request, unless statutory retention obligations or legitimate documentation interests apply.
 
-According to [GDPR Art. 13](https://gdpr-info.eu/art-13-gdpr/) / [GDPR Art. 14](https://gdpr-info.eu/art-14-gdpr/).
+## 5 Cookies, Local Storage, and Similar Technologies
 
-### 3.1 Generally
+Access to information on your terminal equipment and storage of information on your terminal equipment are governed by [Section 25 of the German Telecommunications Digital Services Data Protection Act (TDDDG)](https://www.gesetze-im-internet.de/ttdsg/__25.html).
 
-The technologies used by us are capable of collecting the following data:
+In the default setup, we do not use non-essential cookies, tracking technologies, or comparable technologies for analytics, advertising, or profiling. Where technically necessary session cookies, local storage, or similar technologies are used, they serve exclusively to provide a function expressly requested by you, for example login, language, security, cart, or session functionality. The legal basis for terminal-device access is Section 25(2) TDDDG; subsequent personal-data processing is based on Article 6(1)(b) or Article 6(1)(f) GDPR, depending on the function.
 
-* IP address of your computer or mobile device (a unique address on the internet)
-* date and time of data requests over the internet
-* specific contents and files requested by you
-* operating system (-version) of your computer or mobile device
-* your internet browser's version
-* internet address from where you got to our website or to the offer page of a software/app
+Non-essential technologies, in particular analytics, marketing, or third-party tracking, are used only if valid prior consent has been obtained under Section 25(1) TDDDG and Article 6(1)(a) GDPR. Before such use, this privacy policy must be supplemented with specific information about the provider, purpose, data categories, retention period, recipients, third-country transfers, and withdrawal option.
 
-which is just common technical data. There is no collection of private data like name, age, sex, address or other contact information whatsoever so far.
+## 6 Apps and Software
 
-The listed technical data we might occasionally use for the following reasons:
+Unless a product-specific privacy policy states otherwise, our apps and software products work offline and do not transmit content entered by you to us. Locally stored data remains on your device and cannot be accessed by us.
 
-* recognition and analysis of technical bugs on our side or of hostile attacks (usually by robots)
-* improvement and adaption of our offers in the sense of reasonable support of browsers and devices
+App stores, operating-system providers, and platforms may process their own personal data when you download, install, pay for, update, review, or report errors for an app. The respective provider is responsible for that processing. Please note in particular:
 
-which at most is usage in the moderate sense of [GDPR Art. 6 s. 1 lit. f](https://gdpr-info.eu/art-6-gdpr/).
+- [Apple App Store Privacy](https://www.apple.com/legal/privacy/en-ww/)
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [Microsoft Privacy Statement](https://privacy.microsoft.com/en-us/privacystatement)
 
-### 3.2 When visiting/using our websites
+If you voluntarily provide crash reports or diagnostic data through your operating system or an app store, aggregated or technical information may be made available to us for error analysis. We use such information only to stabilize and improve the app or software.
 
-#### 3.2.1 Cookies
+## 7 Service Providers and Recipients
 
-Cookies are tiny text files with little information that are sent from a website to your browser and are stored on your device, just to be read again from there later.
+Technical service providers may be used for operation, hosting, maintenance, or communication. They receive personal data only to the extent required for the relevant task. Where service providers act as processors, they are contractually bound under Article 28 GDPR.
 
-We directly only use the most harmless manifestation of so-called session cookies. Those only prevent you from the annoying need to log in over and over after doing it once.
+Disclosure may also occur where necessary to comply with legal obligations, establish, exercise, or defend legal claims, prevent abuse, or protect the security of our services.
 
-Indirectly over third-party service providers, that we use, additional cookies are sent, cf. 5.2 and subsections.
+## 8 Third-Country Transfers
 
-You can adjust your browser settings to deny all or certain cookies, or to get informed or asked about whether you agree or disagree.
+We transfer personal data to countries outside the European Union or the European Economic Area only where a legal basis and appropriate safeguards exist, for example an adequacy decision, standard contractual clauses, or explicit consent. For app stores and platform services, the privacy information of the respective providers also applies.
 
-#### 3.2.2 Data transfer
+## 9 Retention
 
-We cannot prevent your data being moved over the internet to servers in other countries, be it temporary or for extended storage time. Data privacy policies can be different there.
+Personal data is stored only for as long as necessary for the relevant purposes. It is then deleted or anonymized unless statutory retention obligations, security interests, or legal claims prevent deletion.
 
-If you are not located in Germany, please be aware that your data will be moved to Germany and will be processed there.
+## 10 Obligation to Provide Data
 
-#### 3.2.3 Links to other websites
+For a mere website visit, technically required access data is necessary because the website cannot otherwise be delivered. When contacting us, you only need to provide the data required to handle your request. Without that information, a response may not be possible.
 
-Our web pages contain links to other websites where you are forwarded to when clicking. We obviously do not have any control over the content of those sites. Probably also different privacy policies hold true there, which you need to investigate yourself again.
+## 11 Data Subject Rights
 
-### 3.3 When installing or using our apps
+Subject to the requirements of the GDPR, you have in particular the following rights:
 
-Just installing an app is regarded as acceptance of this privacy policy and its app specific parts.
+- right of access under Article 15 GDPR;
+- right to rectification under Article 16 GDPR;
+- right to erasure under Article 17 GDPR;
+- right to restriction of processing under Article 18 GDPR;
+- notification right under Article 19 GDPR;
+- right to data portability under Article 20 GDPR;
+- right to object under Article 21 GDPR;
+- protection against solely automated individual decisions under Article 22 GDPR.
 
-More interestingly you can also quit your approval anytime by simply uninstalling.
+Where processing is based on consent, you may withdraw that consent at any time with effect for the future. The lawfulness of processing before withdrawal remains unaffected.
 
-Our apps are distributed over popular app stores, that is by third-party service providers. So there is no direct individual related customer relationship regarding the buying transaction.
+To exercise your rights, a message to the contact details above is sufficient.
 
-Additionally to the technical data from 3.1 and for the same purpose the following data can be transferred to us when installing/using an app:
+## 12 Right to Lodge a Complaint
 
-- The unique device identification number of your mobile device.
-- In the error case (crash) we can view log files from your device, if you agreed on transmission.
+You have the right to lodge a complaint with a data protection supervisory authority. For the controller in Saxony, the regularly competent authority is:
 
-In periodic intervals the mentioned data is anonymously aggregated and processed by the third-party provider of the app store (cf. 3.2.1 and 5.2). The necessary transmisson by the way is not done by the app itself but by the underlying operating system.
+Sächsische Datenschutz- und Transparenzbeauftragte<br>
+Maternistraße 17<br>
+01067 Dresden<br>
+Postal address: Postfach 11 01 32, 01330 Dresden<br>
+Phone: +49 351 85471-101<br>
+Email: post@sdtb.sachsen.de<br>
+Website: [www.datenschutz.sachsen.de](https://www.datenschutz.sachsen.de/kontakt.html)
 
-The app itself does not initiate any data transmission at all, since at the moment exclusively apps without any need of internet connection are offered.
-This means especially that every data you type into the app is saved on the device locally only. It is not viewable by us from the outside.
+## 13 Children's Privacy
 
-Also there is no collection of GPS data, meaning your position is not recognizable for us by that.
+Our services are not directed specifically at children under 16. If you are a parent or guardian and discover that a child has provided us with personal data, please contact us. We will delete such data unless legal reasons require further processing.
 
-Within the app store there is the possibility to leave comments and ratings regarding our apps. For that the privacy policies of the respective stores have to be taken into account (cf. 3.2.1).
-We want to point out that everything that you leave there can be publicly visible, together with your user alias or real name.
+## 14 Security
 
-#### 3.2.1 Links to the privacy policies of the utilized app stores
+We take appropriate technical and organizational measures to protect personal data against loss, misuse, and unauthorized access. However, completely risk-free data transmission or storage on the internet cannot be guaranteed.
 
-- [Apple App Store](https://www.apple.com/legal/privacy/en-ww/)
-- [Google Play Store](https://policies.google.com/privacy)
-- [Microsoft Store](https://privacy.microsoft.com/en-US/privacystatement) (Windows apps)
+## 15 Changes
 
-## 4 Your rights
-
-### 4.1 Right of access by you
-
-According to [GDPR Art. 15](https://gdpr-info.eu/art-15-gdpr/).
-
-You always have the right to get information about whether and, if yes, for which purpose which of your personal data is processed.
-
-We save the mentioned data (cf. 3 and below) for 8 weeks at most and without any connection to any other data not mentioned.
-
-There are more rights about information given by the following sections.
-
-### 4.2 Right of rectification
-
-According to [GDPR Art. 16](https://gdpr-info.eu/art-16-gdpr/).
-
-Should there be a wish or need to correct or complete wrong data we will do so.
-
-### 4.3 Right to be forgotten
-
-According to [GDPR Art. 17](https://gdpr-info.eu/art-17-gdpr/).
-
-You have the right to demand erasure of your data. We will follow your instruction immediately as long as one of the following reasons applies:
-
-- The data is not necessary for the purpose of the collection or processing anymore.
-- You withdraw your agreement on processing.
-- You enter an objection against the processing and there are no privileged reasons for the processing; or you do so because of direct advertising.
-- The person related data was being processed unlawfully.
-- The data was collected in relation to offered services of the information society according to [GDPR Art. 8 s.1](https://gdpr-info.eu/art-8-gdpr/).
-
-We will not ever publish your data. Otherwise we also had the duty to inform respective additional responsibles about the demand of erasure of certain data, links or copies.
-
-We do not need to delete if the processing is required because of any of the following reasons:
-
-- exercise of duty of the freedom of expression and information
-- obligations that result from law or public interest
-- for enforcement, exertion or defense of legal claims
-
-### 4.4 Right to restriction of processing
-
-According to [GDPR Art. 18](https://gdpr-info.eu/art-18-gdpr/).
-
-The restriction of the processing is possible in the following situations:
-
-- For the time span of investigation whether the data collection is legal.
-- Whenever an erasure is possible, alternatively a permanent restriction can be demanded.
-- The other way round you can also prevent us from deleting anything (which also counts as a kind of processing), if you still need the data for enforcement, exertion or defense of legal claims.
-- Immediately after your objection against the data processing, as long as it is not clear yet, whether valid reasons in our favor outweigh those of you.
-
-If the processing was restricted, the affected personal data - except for its storage - is allowed to be processed only in case of your agreement, or for enforcement, exertion or defense of legal claims, or for protection of the rights of another natural or juristic person, or because of reasons of an important public interest of the European Union or a member state.
-
-You will also be informed upfront suspending a restriction.
-
-### 4.5 Notification obligation regarding the previous three sections
-
-According to [GDPR Art. 19](https://gdpr-info.eu/art-19-gdpr/).
-
-Other potential recipients of your personal data will get informed about any correction, erasure or restriction of processing. Unless this is associated with disproportionate effort or proves impossible. Furthermore you can obtain information about these recipients.
-
-### 4.6 Right to data portability
-
-According to [GDPR Art. 20](https://gdpr-info.eu/art-20-gdpr/).
-
-You have the right to obtain the collected data of yours in a common, structured machine readable format, or to let it be transferred to another person responsible without hindrance by the person responsible, if
-
-- the processing is based on an agreement or contract
-- the processing takes place by automated procedures and
-- thereby does not violate the rights or freedom of other persons.
-
-If technically feasible it also has to be made possible to transfer data directly between person responsibles.
-
-### 4.7 Right to object
-
-According to [GDPR Art. 21](https://gdpr-info.eu/art-21-gdpr/).
-
-You have the right to object against data processing out of reasons emerging from your special situation if the data processing
-
- - is of public interest or is run due to public authority, or
- - for conservation of reasonable interest by us or a third-party, and your interests or civil rights do not prevail.
- 
-This also holds for a profiling based on this policy. (Profiling is the attempt to forecast human behavior and interests by data collection, statistics and automated processing and to make decisions accordingly.)
- 
-After an objection we do not process person related data any further, except for we can prove the processing to demand protection for reasons outweighing your interests, rights and liberties. Or the processing serves enforcement, exertion or defense of legal claims.
- 
-If the data is used for direct advertising, you are always free to object against any processing for such reasons. This also holds true for profiling as far as it connects to direct advertising.
- 
-Such objection is of immediate impact without any restrictions.
- 
-### 4.8 Right to object, additions
- 
-According to [GDPR Art. 21](https://gdpr-info.eu/art-21-gdpr/).
- 
-Irrespective policy [2002/58/EG](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32002L0058) you can exert your right to object utilizing automated procedures employing technical specifications.
- 
-For reasons amounting from your specific situation you are free to object against data processings that are done out of scientific or historical research interests or statistical reasons according to [GDPR Art. 89 s. 1](https://gdpr-info.eu/art-89-gdpr/). Except for the processing being of public interest.
- 
-### 4.9 Automated individual decision-making, including profiling
- 
-According to [GDPR Art. 22](https://gdpr-info.eu/art-22-gdpr/).
- 
-In no case you will be target of a decision resulting from an exclusively automated processing - including profiling - that unfolds legal action against you or affects you in any similar manner.
-
-### 4.10 Right to object against earlier acceptance
-
-When data processing is based on any agreement on your behalf, you can object anytime. Although the legitimacy of the processing that took place in between stays untouched.
- 
-### 4.11 Right of complaint at a supervisory authority
- 
-You are free to complain at a [relevant supervisory authority](https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html), if you get the impression of us not conforming to the GDPR.
-
-## 5 Miscellaneous
-
-### 5.1 Disclosure of your data
-
-Under the following circumstances it can be our right or duty to disclose your data:
-
-- to fulfill legal duty,
-- to protect our rights or our property,
-- to prohibit or detect abuse of our products,
-- to guarantee the personal safety of other users or the public safety, or
-- to protect ourselves from legal liability.
-
-### 5.2 Service providers
-
-We make use of service providers to allow for our offer or to support it or to analyse its usage. These providers are only allowed to access your data exclusively for the reason of fulfilling these tasks in accordance with the wishes of us. They are prohibited to disclose the data or use it for other purposes.
-
-#### 5.2.1 Google Analytics
-
-Our web presence and apps potentially utilize Google Analytics, a web analysis service of the Google Inc. ("Google"). Google Analytics uses Cookies (cf. 3.2.1). Furthermore information (including your IP address) is transferred to servers of Google in the US and being stored there. Google uses these informations to create an analysis of the usage of our products and to provide additional related services. Also Google will possibly forward these informations to third-parties as long as this is legally demanded or the data is processed by a third-party on the behalf of Google.
-
-Also here we are talking about the data and its collection purposes mentioned under 3.1 and 3.3. Just by using our websites and apps you agree with the processing of that data by Google.
-
-### 5.3 Data privacy for children
-
-Technically we are not able to verify for sure whether a certain user is a child. If you are a parent and you are noticing your child passing along private data to us unwantedly and without parental approvement, please contact us. We will immediately remove that data.
-
-## 6 Modifications of this privacy policy
-
-Every now and then we will update this privacy policy. The date of te latest change can always be found at the top of the document. The updated policy is operative as soon as it is published here. You should visit this site correspondingly regularly.
-
-A precise history of changes can be found [here](https://github.com/cismypa/legal/blob/master/privacy-en.md).
+We update this privacy policy when our processing, technical implementation, or the legal situation changes. The published version is authoritative.
