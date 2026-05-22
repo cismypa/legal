@@ -16,6 +16,10 @@ Es handelt sich um ein Einzelunternehmen.
 
 Der Einfachheit halber wird mitunter die Bezeichnung **Cismypa** verwendet. Dies ist kein Firmenname. Die Bezeichnung ist als Synonym für den oben genannten Diensteanbieter zu verstehen.
 
+## Kontaktstelle nach dem Digital Services Act
+
+Soweit ein Angebot als Vermittlungsdienst im Sinne der [Verordnung (EU) 2022/2065 (Digital Services Act)](https://eur-lex.europa.eu/eli/reg/2022/2065/oj) einzustufen ist, dient die oben genannte E-Mail-Adresse als zentrale elektronische Kontaktstelle für Behörden, die Europäische Kommission, den Europäischen Ausschuss für digitale Dienste sowie Nutzerinnen und Nutzer. Kommunikation ist auf Deutsch und Englisch möglich.
+
 ## Inhaltlich verantwortlich
 
 Inhaltlich verantwortlich im Sinne von § 18 Abs. 2 MStV, soweit journalistisch-redaktionelle Inhalte angeboten werden:
@@ -27,7 +31,7 @@ Sachsen, Deutschland
 
 ## Verbraucherstreitbeilegung
 
-Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+Information nach [§ 36 Verbraucherstreitbeilegungsgesetz (VSBG)](https://www.gesetze-im-internet.de/vsbg/__36.html): Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
 
 Die [Europäische Plattform zur Online-Streitbeilegung](https://consumer-redress.ec.europa.eu/site-relocation_en?event=main.help.show) wurde zum 20. Juli 2025 eingestellt; ein Link auf diese Plattform wird deshalb nicht mehr angegeben.
 

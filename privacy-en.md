@@ -2,6 +2,8 @@
 
 Version: 22 May 2026, [history of changes](https://github.com/cismypa/legal/blob/master/privacy-en.md)
 
+This English privacy policy is a non-binding convenience translation. The German [Datenschutzerklärung](datenschutz.md) is the controlling text.
+
 This privacy policy describes the data-minimizing default operation of websites, apps, and software offered under the name **Cismypa**. If an individual service uses additional features, for example user accounts, payments, newsletters, contact forms, analytics, advertising, push notifications, maps, embedded videos, social media plugins, cloud synchronization, or crash-reporting SDKs, that service must include a specific privacy-policy supplement before publication.
 
 ## 1 Controller

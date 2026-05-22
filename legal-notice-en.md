@@ -1,5 +1,7 @@
 # Legal Notice
 
+This English legal notice is a non-binding convenience translation. The German [Impressum](impressum.md) is the controlling text.
+
 Information pursuant to [Section 5 of the German Digital Services Act (DDG)](https://www.gesetze-im-internet.de/ddg/__5.html) and [Section 18 of the German Interstate Media Treaty (MStV)](https://www.gesetze-bayern.de/Content/Document/MStV-18), where applicable.
 
 ## Service Provider
@@ -16,6 +18,10 @@ This is a sole proprietorship.
 
 For convenience, the name **Cismypa** may be used. It is not a company name and is to be understood as referring to the service provider named above.
 
+## Contact Point Under the Digital Services Act
+
+Where a service qualifies as an intermediary service within the meaning of [Regulation (EU) 2022/2065 (Digital Services Act)](https://eur-lex.europa.eu/eli/reg/2022/2065/oj), the email address stated above serves as the central electronic contact point for authorities, the European Commission, the European Board for Digital Services, and users. Communication is possible in German and English.
+
 ## Person Responsible for Editorial Content
 
 Responsible within the meaning of Section 18(2) MStV, insofar as journalistic-editorial content is provided:
@@ -27,7 +33,7 @@ Saxony, Germany
 
 ## Consumer Dispute Resolution
 
-We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer dispute resolution body.
+Information pursuant to [Section 36 of the German Consumer Dispute Resolution Act (VSBG)](https://www.gesetze-im-internet.de/vsbg/__36.html): We are neither obliged nor willing to participate in dispute resolution proceedings before a consumer dispute resolution body.
 
 The [European Online Dispute Resolution platform](https://consumer-redress.ec.europa.eu/site-relocation_en?event=main.help.show) was discontinued on 20 July 2025; therefore no link to that platform is provided.
 
