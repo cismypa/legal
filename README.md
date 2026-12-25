@@ -43,6 +43,19 @@ These HTML files are ignored by Git. Regenerate them whenever a Markdown source
 changes, then paste the relevant HTML file contents into Google Sites via
 `Insert > Embed > Embed code`.
 
+To publish, run:
+
+```bash
+./generate-html.py --paste
+```
+
+It regenerates the HTML, then for each page whose HTML changed since the last
+publish it copies the file to the clipboard and waits. In the Google Sites
+editor, click the page's embed, then Edit, select all, paste, then Next and
+Insert. Press Enter in the terminal for the next page. Finally click **Publish**
+in Google Sites. Published hashes are stored in `.published.json` (ignored by
+Git). Use `--paste --all` to go through all four pages.
+
 If `pandoc` is installed, the script uses it for Markdown conversion. If not, it
 falls back to a small built-in converter that supports the Markdown subset used
 by these legal documents. Internal links between the Markdown files are rewritten

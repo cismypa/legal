@@ -3,7 +3,9 @@
 
 from __future__ import annotations
 
+import hashlib
 import html
+import json
 import re
 import shutil
 import subprocess
@@ -13,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE_BASE_URL = "https://sites.google.com/view/cismypa"
+PUBLISHED_STATE = ROOT / ".published.json"
 
 DOCUMENTS = (
     ("datenschutz.md", "datenschutz.html", "de"),
@@ -94,6 +97,18 @@ STYLE = """<style>
 
 
 def main() -> int:
+    args = sys.argv[1:]
+    if args not in ([], ["--paste"], ["--paste", "--all"]):
+        print("Usage: generate-html.py [--paste [--all]]", file=sys.stderr)
+        return 2
+
+    status = generate()
+    if status or not args:
+        return status
+    return paste_changed(include_unchanged="--all" in args)
+
+
+def generate() -> int:
     pandoc = shutil.which("pandoc")
     for source_name, output_name, language in DOCUMENTS:
         source = ROOT / source_name
@@ -113,6 +128,58 @@ def main() -> int:
         print(f"Wrote {output.name}")
 
     return 0
+
+
+def paste_changed(include_unchanged: bool) -> int:
+    """Copy each changed HTML file to the clipboard, one after another."""
+    state = (
+        json.loads(PUBLISHED_STATE.read_text(encoding="utf-8"))
+        if PUBLISHED_STATE.exists()
+        else {}
+    )
+    pending = []
+    for _, output_name, _ in DOCUMENTS:
+        content = (ROOT / output_name).read_text(encoding="utf-8")
+        digest = hashlib.sha256(content.encode("utf-8")).hexdigest()
+        if include_unchanged or state.get(output_name) != digest:
+            pending.append((output_name, content, digest))
+
+    if not pending:
+        print("All pages already published. Use --paste --all to paste anyway.")
+        return 0
+
+    print(f"\n{len(pending)} page(s) to update: {', '.join(n for n, _, _ in pending)}")
+    for index, (output_name, content, digest) in enumerate(pending, 1):
+        page_url = f"{SITE_BASE_URL}/{Path(output_name).stem}"
+        copy_to_clipboard(content)
+        print(
+            f"\n[{index}/{len(pending)}] {output_name} is in the clipboard.\n"
+            f"  Page: {page_url}\n"
+            "  In the Sites editor: click the embed > Edit > select all > paste > Next > Insert."
+        )
+        answer = input("  Enter = done, s = skip, q = quit: ").strip().lower()
+        if answer == "q":
+            break
+        if answer == "s":
+            continue
+        state[output_name] = digest
+        PUBLISHED_STATE.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+
+    print("\nNow click Publish in Google Sites.")
+    return 0
+
+
+def copy_to_clipboard(text: str) -> None:
+    if sys.platform == "darwin":
+        command = ["pbcopy"]
+    elif sys.platform == "win32":
+        command = ["clip"]
+    elif shutil.which("wl-copy"):
+        command = ["wl-copy"]
+    else:
+        command = ["xclip", "-selection", "clipboard"]
+    encoding = "utf-16" if sys.platform == "win32" else "utf-8"
+    subprocess.run(command, input=text.encode(encoding), check=True)
 
 
 def render_with_pandoc(pandoc: str, source: Path) -> str:
