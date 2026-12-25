@@ -1,8 +1,8 @@
 # Datenschutzerklärung
 
-Stand: 22.05.2026, [Änderungshistorie](https://github.com/cismypa/legal/blob/master/datenschutz.md)
+Stand: 25.12.2026, [Änderungshistorie](https://github.com/cismypa/legal/blob/master/datenschutz.md)
 
-Diese Datenschutzerklärung beschreibt den datensparsamen Standardbetrieb von Webseiten, Apps und Software, die unter der Bezeichnung **Cismypa** angeboten werden. Wenn ein einzelnes Angebot zusätzliche Funktionen verwendet, zum Beispiel Nutzerkonten, Zahlungsabwicklung, Newsletter, Kontaktformulare, Analytics, Werbung, Push-Mitteilungen, Karten, eingebettete Videos, Social-Media-Plugins, Cloud-Synchronisation oder Crash-Reporting-SDKs, muss dieses Angebot vor der Veröffentlichung eine ergänzende Datenschutzerklärung erhalten.
+Diese Datenschutzerklärung gilt für Webseiten, Apps und Software der Marke **Cismypa**. Abschnitt 6 erläutert die Besonderheiten von Maps GPX, POI enricher und Fantasy to Reality. Maßgeblich ist die deutsche Fassung.
 
 ## 1 Verantwortlicher
 
@@ -20,7 +20,7 @@ Die Bezeichnung **Cismypa** ist kein Firmenname. Sie wird als Synonym für den o
 
 ## 2 Grundsätze
 
-Wir verarbeiten personenbezogene Daten nur, soweit dies für Betrieb, Sicherheit, Kommunikation, Vertragserfüllung oder rechtliche Pflichten erforderlich ist. Eine Weitergabe zu Werbezwecken, ein Verkauf personenbezogener Daten, Profiling und automatisierte Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung finden nicht statt.
+Wir verarbeiten personenbezogene Daten für Betrieb, Sicherheit, Kommunikation, Vertragserfüllung und rechtliche Pflichten sowie für die in Abschnitt 6.1 beschriebene Werbung. Dabei können Werbepartner Daten erhalten und für personalisierte Werbung Profile bilden. Wir verkaufen keine personenbezogenen Daten und treffen keine ausschließlich automatisierten Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung.
 
 Die Rechtsgrundlagen ergeben sich insbesondere aus Art. 6 Abs. 1 DSGVO:
 
@@ -42,7 +42,7 @@ Beim Aufruf unserer Webseiten werden technisch notwendige Daten verarbeitet, die
 
 Diese Daten werden verarbeitet, um Webseiten auszuliefern, technische Stabilität sicherzustellen, Fehler zu analysieren und Angriffe oder Missbrauch zu erkennen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Soweit eine Verarbeitung zur Erfüllung rechtlicher Pflichten erforderlich ist, ist Art. 6 Abs. 1 lit. c DSGVO die Rechtsgrundlage.
 
-Server-Logfiles werden grundsätzlich spätestens nach 8 Wochen gelöscht oder anonymisiert. Eine längere Speicherung erfolgt nur, wenn dies zur Aufklärung konkreter Sicherheitsvorfälle, zur Missbrauchsabwehr oder zur Rechtsverfolgung erforderlich ist.
+Logfiles unserer Webseiten werden grundsätzlich spätestens nach 8 Wochen gelöscht oder anonymisiert. Eine längere Speicherung erfolgt nur, wenn dies zur Aufklärung konkreter Sicherheitsvorfälle, zur Missbrauchsabwehr oder zur Rechtsverfolgung erforderlich ist. Für den Verbindungsserver von Fantasy to Reality gilt Abschnitt 6.4.
 
 ## 4 Kontaktaufnahme
 
@@ -54,13 +54,13 @@ Rechtsgrundlage ist je nach Inhalt der Anfrage Art. 6 Abs. 1 lit. b DSGVO, Art. 
 
 Für den Zugriff auf Informationen in Ihrer Endeinrichtung und die Speicherung von Informationen auf Ihrer Endeinrichtung gilt [§ 25 Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz (TDDDG)](https://www.gesetze-im-internet.de/ttdsg/__25.html).
 
-Im Standardbetrieb verwenden wir keine nicht erforderlichen Cookies, Tracking-Technologien oder vergleichbare Technologien zur Analyse, Werbung oder Profilbildung. Soweit technisch notwendige Session-Cookies, Local Storage oder ähnliche Technologien eingesetzt werden, dienen sie ausschließlich dazu, eine von Ihnen ausdrücklich gewünschte Funktion bereitzustellen, zum Beispiel eine Anmeldung, Spracheinstellung, Sicherheitseinstellung oder Warenkorb-/Sitzungsfunktion. Rechtsgrundlage für den Zugriff auf das Endgerät ist § 25 Abs. 2 TDDDG; die anschließende Verarbeitung personenbezogener Daten erfolgt je nach Funktion auf Grundlage von Art. 6 Abs. 1 lit. b oder lit. f DSGVO.
+Soweit Session-Cookies, lokale Speicherung oder ähnliche Technologien für eine von Ihnen ausdrücklich gewünschte Funktion unbedingt erforderlich sind, etwa für eine Spracheinstellung oder Sitzung, beruht der Zugriff auf § 25 Abs. 2 TDDDG. Die anschließende Verarbeitung personenbezogener Daten erfolgt je nach Funktion auf Grundlage von Art. 6 Abs. 1 lit. b oder lit. f DSGVO.
 
-Nicht erforderliche Technologien, insbesondere Analytics-, Marketing- oder Drittanbieter-Tracking, werden nur eingesetzt, wenn vorab eine wirksame Einwilligung nach § 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO eingeholt wurde. Vor einem solchen Einsatz muss die Datenschutzerklärung um konkrete Angaben zu Anbieter, Zweck, Datenarten, Speicherdauer, Empfängern, Drittlandübermittlungen und Widerrufsmöglichkeit ergänzt werden.
+Für nicht erforderliche Zugriffe auf Ihr Gerät, insbesondere das Auslesen der Werbe-ID für Werbung, ist vorab Ihre Einwilligung nach § 25 Abs. 1 TDDDG erforderlich. Für die damit verbundene Verarbeitung personenbezogener Daten gilt Art. 6 Abs. 1 lit. a DSGVO. Einzelheiten und Widerrufsmöglichkeiten finden Sie in Abschnitt 6.1.
 
 ## 6 Apps und Software
 
-Soweit nicht in einer produktspezifischen Datenschutzerklärung anders beschrieben, funktionieren unsere Apps und Softwareprodukte offline und übermitteln keine von Ihnen eingegebenen Inhalte an uns. Lokal gespeicherte Daten verbleiben auf Ihrem Gerät und sind für uns nicht einsehbar.
+Maps GPX, POI enricher und Fantasy to Reality nutzen das Internet. Bei jeder Verbindung erhält der jeweilige Dienst Ihre IP-Adresse und technische Anfragedaten. Ohne Verbindung stehen die jeweiligen Online-Funktionen nicht zur Verfügung. Soweit die Übermittlung für eine von Ihnen angeforderte vertragliche Leistung erforderlich ist, beruht sie auf Art. 6 Abs. 1 lit. b DSGVO.
 
 App-Stores, Betriebssystemanbieter und Plattformen können beim Herunterladen, Installieren, Bezahlen, Aktualisieren, Bewerten oder Melden von Fehlern eigene personenbezogene Daten verarbeiten. Dafür ist der jeweilige Anbieter verantwortlich. Bitte beachten Sie insbesondere:
 
@@ -69,6 +69,30 @@ App-Stores, Betriebssystemanbieter und Plattformen können beim Herunterladen, I
 - [Microsoft Datenschutz](https://privacy.microsoft.com/de-de/privacystatement)
 
 Wenn Sie über Ihr Betriebssystem oder einen App-Store freiwillig Absturzberichte oder Diagnosedaten bereitstellen, können uns aggregierte oder technische Informationen zur Fehleranalyse angezeigt werden. Wir verwenden solche Informationen ausschließlich zur Stabilisierung und Verbesserung der App oder Software.
+
+### 6.1 Werbung und Käufe in den drei Android-Apps
+
+**Google AdMob.** Zur Finanzierung der Apps zeigen wir Werbung von Google AdMob (im Europäischen Wirtschaftsraum: Google Ireland Limited, Dublin, Irland). Google und beteiligte Werbepartner können Ihre IP-Adresse und den daraus abgeleiteten ungefähren Standort, Gerätekennungen wie die Android-Werbe-ID, App- und Anzeigeninteraktionen sowie Diagnosedaten erhalten. Sie nutzen diese Daten zur Auslieferung und Messung von Werbung, zur Betrugsabwehr und je nach Auswahl zur Personalisierung.
+
+**Einwilligung und Widerruf.** Je nach App-Version und Region zeigt Googles User Messaging Platform einen Dialog zur Auswahl der Werbezwecke und Partner an. Soweit die App Datenschutzoptionen anbietet, können Sie diese erneut öffnen, Ihre Auswahl ändern und Einwilligungen für die Zukunft widerrufen. Sie können uns auch über Abschnitt 1 kontaktieren. In den Android-Einstellungen können Sie zusätzlich die Werbe-ID löschen oder zurücksetzen. Das ersetzt keinen Widerruf. Auch nicht personalisierte Werbung kann technische Daten erfordern.
+
+**Google Play Billing.** Bei einem In-App-Kauf, etwa zum Entfernen von Werbung, verarbeitet Google Play Ihre Konto- und Zahlungsdaten. Die App erhält Produktkennung, Kaufstatus und Kauf-Token, um den Kauf zu prüfen und die Funktion freizuschalten oder wiederherzustellen (Art. 6 Abs. 1 lit. b DSGVO). Ihre vollständigen Zahlungsdaten erhalten wir dabei nicht.
+
+Google kann Daten auch in den USA verarbeiten. Zu den Garantien siehe Abschnitt 8 und [Googles Hinweise zu Datenübermittlungen](https://policies.google.com/privacy/frameworks?hl=de). Weitere Informationen: [Datennutzung durch Google in Apps](https://policies.google.com/technologies/partner-sites?hl=de) und [Speicherdauer bei Google](https://policies.google.com/technologies/retention?hl=de).
+
+### 6.2 Maps GPX
+
+Die App liest GPX-Dateien auf Ihrem Gerät. Erst wenn Sie die Standortfunktion antippen und die Berechtigung erteilen, ruft die App Ihren Standort zur Anzeige auf der Karte ab. Sie können die Berechtigung in Android entziehen. Für die Karte lädt die App Skripte von jsDelivr und je nach Kartenebene Kartenkacheln von OpenStreetMap oder OpenTopoMap. Die angeforderten Kacheln lassen auf den sichtbaren Kartenausschnitt und damit gegebenenfalls auf Ihren Standort schließen. Wenn Sie einen Wegpunkt in Google Maps öffnen, erhält Google die Zielkoordinaten.
+
+### 6.3 POI enricher
+
+Für die Ortssuche und die Zuordnung von Ortsnamen übermittelt die App Ortsnamen oder Koordinaten an Nominatim. Für die Suche nach interessanten Orten entlang einer Route erhält Overpass Routenpunkte, für die Routenberechnung erhält OSRM Routenpunkte. Diese Angaben können Ihren Reiseweg erkennen lassen. Wenn Sie einen Google-Maps-Kurzlink verwenden, sendet die App den Link zur Auflösung an Google.
+
+### 6.4 Fantasy to Reality
+
+Wenn Sie zwei Geräte koppeln, vermittelt unser Verbindungsserver (Relay) die Verbindung über einen Beitrittscode. Die Geräte tauschen die Inhalte verschlüsselt über das Relay aus.
+
+Die Anwendungsprotokolle des Relays können IP-Adressen, Zeitpunkte und Beitrittscodes enthalten. Getrennt erfasste Fehlerprotokolle des nginx- oder des gebündelten Caddy-Proxys können IP-Adressen und Zeitpunkte enthalten. Wir verwenden sie zur Fehleranalyse und Missbrauchsabwehr (Art. 6 Abs. 1 lit. f DSGVO). HTTP- und HTTPS-Zugriffsprotokolle sind deaktiviert. Die Protokolle werden automatisch spätestens 8 Tage nach ihrer Entstehung gelöscht; ein Neustart des Servers kann sie früher löschen. Die Achtwochenfrist für Webseiten gilt nicht für diese Protokolle.
 
 ## 7 Dienstleister und Empfänger
 
