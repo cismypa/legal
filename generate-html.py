@@ -24,11 +24,13 @@ DOCUMENTS = (
     ("privacy-en.md", "privacy-en.html", "en"),
 )
 
-INTERNAL_LINKS = {
+# Published Google Sites page for each Markdown source. The English pages
+# live on a separate site.
+PAGE_URLS = {
     "datenschutz.md": f"{SITE_BASE_URL}/datenschutz",
     "impressum.md": f"{SITE_BASE_URL}/impressum",
-    "legal-notice-en.md": f"{SITE_BASE_URL}/legal-notice-en",
-    "privacy-en.md": f"{SITE_BASE_URL}/privacy-en",
+    "legal-notice-en.md": f"{SITE_BASE_URL}-en/legal-notice",
+    "privacy-en.md": f"{SITE_BASE_URL}-en/privacy-policy",
 }
 
 STYLE = """<style>
@@ -138,19 +140,18 @@ def paste_changed(include_unchanged: bool) -> int:
         else {}
     )
     pending = []
-    for _, output_name, _ in DOCUMENTS:
+    for source_name, output_name, _ in DOCUMENTS:
         content = (ROOT / output_name).read_text(encoding="utf-8")
         digest = hashlib.sha256(content.encode("utf-8")).hexdigest()
         if include_unchanged or state.get(output_name) != digest:
-            pending.append((output_name, content, digest))
+            pending.append((output_name, content, digest, PAGE_URLS[source_name]))
 
     if not pending:
         print("All pages already published. Use --paste --all to paste anyway.")
         return 0
 
-    print(f"\n{len(pending)} page(s) to update: {', '.join(n for n, _, _ in pending)}")
-    for index, (output_name, content, digest) in enumerate(pending, 1):
-        page_url = f"{SITE_BASE_URL}/{Path(output_name).stem}"
+    print(f"\n{len(pending)} page(s) to update: {', '.join(p[0] for p in pending)}")
+    for index, (output_name, content, digest, page_url) in enumerate(pending, 1):
         copy_to_clipboard(content)
         print(
             f"\n[{index}/{len(pending)}] {output_name} is in the clipboard.\n"
@@ -271,7 +272,7 @@ def render_inline_text(text: str) -> str:
 
 
 def rewrite_internal_links(body: str) -> str:
-    for md_path, site_url in INTERNAL_LINKS.items():
+    for md_path, site_url in PAGE_URLS.items():
         body = body.replace(f'href="{md_path}"', f'href="{site_url}"')
         body = body.replace(f"href='{md_path}'", f"href='{site_url}'")
     return body

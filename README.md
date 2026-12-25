@@ -59,7 +59,7 @@ Git). Use `--paste --all` to go through all four pages.
 If `pandoc` is installed, the script uses it for Markdown conversion. If not, it
 falls back to a small built-in converter that supports the Markdown subset used
 by these legal documents. Internal links between the Markdown files are rewritten
-to the corresponding `https://sites.google.com/view/cismypa/...` URLs.
+to the corresponding published Google Sites URLs (`PAGE_URLS` in the script).
 
 ## Current legal baseline
 
